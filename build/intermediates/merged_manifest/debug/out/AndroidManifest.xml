@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.capstone"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="21"
+        android:targetSdkVersion="30" />
+    <!--
+         The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+         Google Maps Android API v2, but you must specify either coarse or fine
+         location permissions for the "MyLocation" functionality.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!--
+         The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+         Google Maps Android API v2, but you must specify either coarse or fine
+         location permissions for the "MyLocation" functionality.
+    -->
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission android:name="android.permission.READ_PROFILE" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+    <uses-feature
+        android:glEsVersion="0x00020000"
+        android:required="true" />
+
+    <application
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:debuggable="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:testOnly="true"
+        android:theme="@style/Theme.Capstone"
+        android:usesCleartextTraffic="true" >
+        <activity android:name="com.example.capstone.TransferPaypal" >
+        </activity>
+        <activity android:name="com.example.capstone.myaccount.ItemPieActivity" />
+        <activity android:name="com.example.capstone.myaccount.SalesActivity" />
+        <activity android:name="com.example.capstone.myaccount.ItemHistory" />
+
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.example.capstone.provider"
+            android:exported="false"
+            android:grantUriPermissions="true" >
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity android:name="com.example.capstone.myaccount.ValidVerify" />
+        <activity android:name="com.example.capstone.TransferMoney" />
+        <activity android:name="com.example.capstone.SearchMapActivity" />
+        <activity android:name="com.example.capstone.myaccount.CheckWallet" />
+        <activity android:name="com.example.capstone.Splash" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name="com.example.capstone.service.OnClearFromRecentService"
+            android:stopWithTask="false" />
+
+        <activity android:name="com.example.capstone.TermsServices" />
+        <activity android:name="com.example.capstone.About" />
+        <activity android:name="com.example.capstone.SearchActivity" />
+        <activity android:name="com.example.capstone.myaccount.ShopCreateFirst" />
+        <activity android:name="com.example.capstone.WizardTutorial" />
+        <activity android:name="com.example.capstone.myaccount.MapViewLocation" />
+        <activity android:name="com.example.capstone.myaccount.MyToolsAdd" />
+
+        <uses-library
+            android:name="org.apache.http.legacy"
+            android:required="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.example.capstone.provider"
+            android:exported="false"
+            android:grantUriPermissions="true" >
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity android:name="com.example.capstone.TestActivity" />
+
+        <receiver android:name="com.example.capstone.receiver.MyReceiver" >
+            <intent-filter
+                android:enabled="true"
+                android:exported="true" >
+                <action android:name="android.intent.action.TIME_TICK" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <activity android:name="com.example.capstone.myaccount.MapChange" />
+        <activity android:name="com.example.capstone.ShoppingCart" />
+        <activity android:name="com.example.capstone.ReviewList" />
+        <activity android:name="com.example.capstone.myaccount.SentDetailsPaid" />
+        <activity android:name="com.example.capstone.myaccount.SentDetailsConfirmed" />
+        <activity android:name="com.example.capstone.myaccount.MessagesList" />
+        <activity android:name="com.example.capstone.myaccount.MessagesDirect" />
+        <activity android:name="com.example.capstone.myaccount.Wallet" >
+        </activity>
+        <activity android:name="com.example.capstone.myaccount.ReceivedDetailsPaid" />
+        <activity android:name="com.example.capstone.myaccount.ReceivedDetailsConfirmed" />
+        <activity android:name="com.example.capstone.myaccount.ReceivedDetails" />
+        <activity android:name="com.example.capstone.myaccount.SentDetails" />
+        <activity android:name="com.example.capstone.myaccount.Account" />
+        <activity android:name="com.example.capstone.myaccount.MyTools" />
+        <activity android:name="com.example.capstone.myaccount.Notification" />
+        <activity android:name="com.example.capstone.myaccount.Messages" />
+        <activity android:name="com.example.capstone.myaccount.Profile" >
+        </activity>
+        <activity android:name="com.example.capstone.MyAccount" />
+        <activity android:name="com.example.capstone.ListItem" />
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+
+        <activity android:name="com.example.capstone.Register" />
+        <activity android:name="com.example.capstone.VerificationTimer" />
+        <activity android:name="com.example.capstone.VerificationCode" >
+        </activity>
+        <activity android:name="com.example.capstone.VerificationPhone" />
+        <activity android:name="com.example.capstone.Login" >
+        </activity>
+        <activity android:name="com.example.capstone.ToolCategoryList" />
+        <activity android:name="com.example.capstone.ToolCategory" />
+        <activity android:name="com.example.capstone.ToolItemCheckout" />
+        <activity android:name="com.example.capstone.ToolItemDetails" />
+        <activity android:name="com.example.capstone.ToolProfile" />
+        <activity android:name="com.example.capstone.ToolDetails" />
+        <activity android:name="com.example.capstone.ToolRequest" />
+        <activity
+            android:name="com.example.capstone.MapsActivity"
+            android:label="@string/title_activity_maps" />
+        <activity android:name="com.example.capstone.MainActivity" >
+        </activity>
+        <activity
+            android:name="com.braintreepayments.api.BraintreeBrowserSwitchActivity"
+            android:launchMode="singleTask" >
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="com.example.capstone.braintree" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.braintreepayments.api.threedsecure.ThreeDSecureWebViewActivity"
+            android:theme="@style/bt_three_d_secure_theme" />
+        <activity
+            android:name="com.braintreepayments.api.dropin.DropInActivity"
+            android:theme="@style/bt_drop_in_activity_theme" />
+        <activity
+            android:name="com.braintreepayments.api.dropin.AddCardActivity"
+            android:theme="@style/bt_add_card_activity_theme" />
+        <activity
+            android:name="com.braintreepayments.api.dropin.VaultManagerActivity"
+            android:theme="@style/bt_vault_manager_activity_theme" />
+        <activity
+            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!--
+            Service handling Google Sign-In user revocation. For apps that do not integrate with
+            Google Sign-In, this service will never be started.
+        -->
+        <service
+            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+            android:exported="true"
+            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" />
+        <service
+            android:name="com.google.firebase.components.ComponentDiscoveryService"
+            android:directBootAware="true"
+            android:exported="false" >
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+            <meta-data
+                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+                android:value="com.google.firebase.components.ComponentRegistrar" />
+        </service>
+
+        <activity
+            android:name="com.google.firebase.auth.internal.FederatedSignInActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:permission="com.google.firebase.auth.api.gms.permission.LAUNCH_FEDERATED_SIGN_IN"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+
+        <activity
+            android:name="com.braintreepayments.api.AndroidPayActivity"
+            android:theme="@style/bt_transparent_activity" />
+        <activity
+            android:name="com.braintreepayments.api.GooglePaymentActivity"
+            android:theme="@style/bt_transparent_activity" />
+
+        <service android:name="com.braintreepayments.api.internal.AnalyticsIntentService" />
+
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:authorities="com.example.capstone.firebaseinitprovider"
+            android:exported="false"
+            android:initOrder="100" />
+
+        <activity
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+
+</manifest>

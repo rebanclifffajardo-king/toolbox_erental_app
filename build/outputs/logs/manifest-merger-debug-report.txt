@@ -1,0 +1,856 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:52:9-60:20
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:90:9-98:20
+	android:grantUriPermissions
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:56:13-47
+	android:authorities
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:54:13-60
+	android:exported
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:55:13-37
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:53:13-62
+data
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:173:17-69
+	android:scheme
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:173:23-66
+manifest
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:2:1-32:12
+MERGED from [com.braintreepayments:card-form:3.5.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ac07e8c1d5fdde603d8b35708a5b09fb/jetified-card-form-3.5.0/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.material:material:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f1f96acebd100585f1bf145f7a5231f4/material-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7fa7f001d2d2f29ac56ffaba452f9354/constraintlayout-2.0.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/e98a027b550e5af226250695538cc1b3/appcompat-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.akexorcist:googledirectionlibrary:1.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/17bf58d09e927be2c298ce3c493ad076/jetified-googledirectionlibrary-1.0.4/AndroidManifest.xml:2:1-13:12
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:17:1-38:12
+MERGED from [com.google.android.gms:play-services-location:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1affe943969d44fb18db4994836e1557/jetified-play-services-location-17.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:17:1-39:12
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:17:1-42:12
+MERGED from [com.firebase:geofire-android:2.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/18b4b16fad390c375070f06e3ce7568a/jetified-geofire-android-2.1.1/AndroidManifest.xml:1:1-5:12
+MERGED from [de.hdodenhof:circleimageview:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5a76c79e7e37a74eea7bcede2c0ab6e1/jetified-circleimageview-1.2.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.balysv:material-ripple:1.0.2] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/22dd95d9f8506acbb3b6d2bb2b013ef5/jetified-material-ripple-1.0.2/AndroidManifest.xml:2:1-14:12
+MERGED from [com.mikhaellopez:circularimageview:3.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/2c6f2592f0a9e7d24f45fed683c00ff9/jetified-circularimageview-3.2.0/AndroidManifest.xml:2:1-11:12
+MERGED from [pl.droidsonroids.gif:android-gif-drawable:1.2.19] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/586cc679eb74c2b03414386c2e0e3157/jetified-android-gif-drawable-1.2.19/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b41b3a215ed021f62ee02d898cba3947/legacy-support-v4-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:15:1-39:12
+MERGED from [com.toptoche.searchablespinner:searchablespinnerlibrary:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/86f467067655f4b425d171b32b5cc6ea/jetified-searchablespinnerlibrary-1.3.1/AndroidManifest.xml:2:1-17:12
+MERGED from [com.android.volley:volley:1.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6147a7a0667b0e870c6298896eca9146/jetified-volley-1.1.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:2:1-17:12
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:2:1-26:12
+MERGED from [com.paypal.android.sdk:paypal-one-touch:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1f7daedda83a3ca3c8601283836d1e92/jetified-paypal-one-touch-2.18.1/AndroidManifest.xml:2:1-13:12
+MERGED from [com.braintreepayments.api:core:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/e9fab44699605bc5780b6408a261e1cc/jetified-core-2.18.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.braintreepayments:browser-switch:0.1.7] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8177e1abe9e5356892f98b127adeb8b0/jetified-browser-switch-0.1.7/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.browser:browser:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/880d11b6c0395a34d7896d6a9bf33561/browser-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ef5c23fa43dc844b37df88a7a1b2427f/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/d7a9f829cd3577c86345dddde1c6af24/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/104624843ab82bf0f0070bd7ca7488ae/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b5a8dcc7e3db79ae8900be3008b42d9a/jetified-play-services-places-placereport-17.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/57f959b3e3b080bd3e570b9d0c950960/jetified-play-services-auth-api-phone-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-auth-base:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/a3ddd709750ec67486e0613b4392bebf/jetified-play-services-auth-base-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/12f1bbf6f42255b5a3fc7fea59cdafa3/jetified-firebase-auth-interop-19.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:15:1-39:12
+MERGED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:17:1-29:12
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1610fa7d4d8dcf74753b9cee1e272637/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3dd31304fa3897abec167b59287e7e00/jetified-play-services-basement-17.0.0/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/10bf8424f6b2f6df24d0ac6eeecb0e30/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8ab4595dd80d53bf4ee1687c97536e5d/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/373a7638d0aea7747e8332ae7fa32518/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f237dcb2da189d03ddc7445d4891e9e7/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c38dedec20a05d5affb598676a66e79d/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3f91fad01bd02baed78ec7b0d5855ef5/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/d9ce7bac19926a9e6bd2dc4a81099d1e/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5df40c069446e126ddad5d9255fc1c5d/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/9afbbb553d95a6db3e6600621d60ca0d/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/db9f1abe6b84cce60e3b1e5b4d73e411/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media:media:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1fbcf6e000228f54cdc1a3337343cda2/media-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/10bd7a0a36084a8c146d6e1669cb77f2/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cb7384ed093563fd62c0c50e88337911/jetified-activity-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cbb30162785ac8b55b73ec9b5c24cfeb/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/4b7668ba28a7a5c4166d472f0b16d537/slidingpanelayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f469d81f40a3d6c52349d540db31f4fa/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/da28d8956ae0addf7df63ce27863a7b5/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ae6fb67046fa68bedf81c1b9098759ea/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6a773b42e98d21dcaff633a6ca9773c5/core-1.3.1/AndroidManifest.xml:17:1-26:12
+MERGED from [com.google.firebase:firebase-components:16.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/157a5ef608afa4aae522cd3df6a94ddb/jetified-firebase-components-16.0.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cbaa29f963df67f52870a62d4cf4359d/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/79fb175aa064ede9c74fb584dcf7d199/versionedparcelable-1.1.0/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6c283dd7ca21d3943bea980a8c0c2127/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/bd814a6486739130691b8476700de0b3/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/9b7e9ff9fc8eef6aedb208f6530f8105/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/4ba4ece4477e65180e3d4799cbf3908e/lifecycle-runtime-2.1.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f3a3a99faf9bbb321e7613d44b699bb3/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1bb86eeb1c5d9a3a085a85765170daf2/jetified-savedstate-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/df99a974fa1bb5b12dbaca6a5601e706/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/a9076a1261d1926d6e714ab80d2474a5/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/0bac0aa362a5da50057ffefb39bd087c/core-runtime-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/55bf31807a0b6d96a37e9578ec75f688/jetified-annotation-experimental-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-database-collection:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/550a476b580b6e18cda011d4fdb8ff88/jetified-firebase-database-collection-17.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [pl.droidsonroids:relinker:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8a18891bfb90c026df39ac0b9dbbd404/jetified-relinker-1.3.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.braintreepayments.api:visa-checkout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c3608f49e445a5722f71bcdf33e00e50/jetified-visa-checkout-1.0.0/AndroidManifest.xml:2:1-12:12
+MERGED from [com.paypal.android.sdk:data-collector:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5680b8ca1b254da7e91b79d50f57995f/jetified-data-collector-2.18.1/AndroidManifest.xml:2:1-13:12
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+	package
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:3:5-35
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:1-178:12
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:9:5-79
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:9:22-76
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:15:5-98
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:15:22-95
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:16:5-81
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:16:22-78
+uses-permission#android.permission.INTERNET
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:17:5-67
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:13:5-67
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:13:5-67
+MERGED from [com.akexorcist:googledirectionlibrary:1.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/17bf58d09e927be2c298ce3c493ad076/jetified-googledirectionlibrary-1.0.4/AndroidManifest.xml:11:5-67
+MERGED from [com.akexorcist:googledirectionlibrary:1.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/17bf58d09e927be2c298ce3c493ad076/jetified-googledirectionlibrary-1.0.4/AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:26:5-67
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:26:5-67
+MERGED from [com.firebase:geofire-android:2.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/18b4b16fad390c375070f06e3ce7568a/jetified-geofire-android-2.1.1/AndroidManifest.xml:4:3-64
+MERGED from [com.firebase:geofire-android:2.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/18b4b16fad390c375070f06e3ce7568a/jetified-geofire-android-2.1.1/AndroidManifest.xml:4:3-64
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:27:5-67
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:27:5-67
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:12:5-67
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:12:5-67
+MERGED from [com.paypal.android.sdk:paypal-one-touch:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1f7daedda83a3ca3c8601283836d1e92/jetified-paypal-one-touch-2.18.1/AndroidManifest.xml:11:5-67
+MERGED from [com.paypal.android.sdk:paypal-one-touch:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1f7daedda83a3ca3c8601283836d1e92/jetified-paypal-one-touch-2.18.1/AndroidManifest.xml:11:5-67
+MERGED from [com.paypal.android.sdk:data-collector:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5680b8ca1b254da7e91b79d50f57995f/jetified-data-collector-2.18.1/AndroidManifest.xml:11:5-67
+MERGED from [com.paypal.android.sdk:data-collector:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5680b8ca1b254da7e91b79d50f57995f/jetified-data-collector-2.18.1/AndroidManifest.xml:11:5-67
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:17:22-64
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:18:5-80
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:18:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:19:5-81
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:19:22-78
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:21:5-79
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:12:5-79
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:12:5-79
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:25:5-79
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:25:5-79
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:26:5-79
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:11:5-79
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:11:5-79
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:21:22-76
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:22:5-78
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:22:22-75
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:23:22-65
+uses-permission#android.permission.GET_ACCOUNTS
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:24:5-71
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:24:22-68
+uses-permission#android.permission.READ_PROFILE
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:25:5-71
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:25:22-68
+uses-permission#android.permission.READ_CONTACTS
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:26:5-72
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:26:22-69
+uses-permission#android.permission.CALL_PHONE
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:27:5-69
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:27:22-66
+uses-feature#android.hardware.camera
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:29:5-31:35
+	android:required
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:31:9-32
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:30:9-47
+application
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:33:5-176:19
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:15:5-30:19
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:15:5-30:19
+MERGED from [com.google.android.material:material:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f1f96acebd100585f1bf145f7a5231f4/material-1.2.1/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f1f96acebd100585f1bf145f7a5231f4/material-1.2.1/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7fa7f001d2d2f29ac56ffaba452f9354/constraintlayout-2.0.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7fa7f001d2d2f29ac56ffaba452f9354/constraintlayout-2.0.4/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:30:5-36:19
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:30:5-36:19
+MERGED from [com.google.android.gms:play-services-location:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1affe943969d44fb18db4994836e1557/jetified-play-services-location-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1affe943969d44fb18db4994836e1557/jetified-play-services-location-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:22:5-37:19
+MERGED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:22:5-37:19
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:23:5-40:19
+MERGED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:23:5-40:19
+MERGED from [de.hdodenhof:circleimageview:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5a76c79e7e37a74eea7bcede2c0ab6e1/jetified-circleimageview-1.2.1/AndroidManifest.xml:9:5-20
+MERGED from [de.hdodenhof:circleimageview:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5a76c79e7e37a74eea7bcede2c0ab6e1/jetified-circleimageview-1.2.1/AndroidManifest.xml:9:5-20
+MERGED from [com.balysv:material-ripple:1.0.2] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/22dd95d9f8506acbb3b6d2bb2b013ef5/jetified-material-ripple-1.0.2/AndroidManifest.xml:12:5-20
+MERGED from [com.balysv:material-ripple:1.0.2] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/22dd95d9f8506acbb3b6d2bb2b013ef5/jetified-material-ripple-1.0.2/AndroidManifest.xml:12:5-20
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:29:5-37:19
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:29:5-37:19
+MERGED from [com.toptoche.searchablespinner:searchablespinnerlibrary:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/86f467067655f4b425d171b32b5cc6ea/jetified-searchablespinnerlibrary-1.3.1/AndroidManifest.xml:11:5-15:19
+MERGED from [com.toptoche.searchablespinner:searchablespinnerlibrary:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/86f467067655f4b425d171b32b5cc6ea/jetified-searchablespinnerlibrary-1.3.1/AndroidManifest.xml:11:5-15:19
+MERGED from [com.android.volley:volley:1.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6147a7a0667b0e870c6298896eca9146/jetified-volley-1.1.1/AndroidManifest.xml:9:5-20
+MERGED from [com.android.volley:volley:1.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6147a7a0667b0e870c6298896eca9146/jetified-volley-1.1.1/AndroidManifest.xml:9:5-20
+MERGED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:11:5-15:19
+MERGED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:11:5-15:19
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:14:5-24:19
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:14:5-24:19
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b5a8dcc7e3db79ae8900be3008b42d9a/jetified-play-services-places-placereport-17.0.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b5a8dcc7e3db79ae8900be3008b42d9a/jetified-play-services-places-placereport-17.0.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/12f1bbf6f42255b5a3fc7fea59cdafa3/jetified-firebase-auth-interop-19.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/12f1bbf6f42255b5a3fc7fea59cdafa3/jetified-firebase-auth-interop-19.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:25:5-37:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:25:5-37:19
+MERGED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:22:5-27:19
+MERGED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:22:5-27:19
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1610fa7d4d8dcf74753b9cee1e272637/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1610fa7d4d8dcf74753b9cee1e272637/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3dd31304fa3897abec167b59287e7e00/jetified-play-services-basement-17.0.0/AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3dd31304fa3897abec167b59287e7e00/jetified-play-services-basement-17.0.0/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.core:core:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6a773b42e98d21dcaff633a6ca9773c5/core-1.3.1/AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6a773b42e98d21dcaff633a6ca9773c5/core-1.3.1/AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/79fb175aa064ede9c74fb584dcf7d199/versionedparcelable-1.1.0/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/79fb175aa064ede9c74fb584dcf7d199/versionedparcelable-1.1.0/AndroidManifest.xml:24:5-25:19
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6a773b42e98d21dcaff633a6ca9773c5/core-1.3.1/AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:38:9-35
+	android:label
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:36:9-41
+	tools:ignore
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:17:9-39
+	android:roundIcon
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:37:9-54
+	android:icon
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:35:9-43
+	android:allowBackup
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:34:9-35
+	android:theme
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:39:9-46
+	android:usesCleartextTraffic
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:40:9-44
+activity#com.example.capstone.TransferPaypal
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:41:9-43:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:41:19-49
+activity#com.example.capstone.myaccount.ItemPieActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:44:9-72
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:44:19-60
+activity#com.example.capstone.myaccount.SalesActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:45:9-70
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:45:19-58
+activity#com.example.capstone.myaccount.ItemHistory
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:46:9-68
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:46:19-56
+uses-library#org.apache.http.legacy
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:48:9-50:40
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:33:9-35:40
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:33:9-35:40
+	android:required
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:50:13-37
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:49:13-50
+activity#com.example.capstone.myaccount.ValidVerify
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:62:9-59
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:62:19-56
+activity#com.example.capstone.TransferMoney
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:63:9-51
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:63:19-48
+activity#com.example.capstone.SearchMapActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:64:9-55
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:64:19-52
+activity#com.example.capstone.myaccount.CheckWallet
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:65:9-59
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:65:19-56
+activity#com.example.capstone.Splash
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:66:9-72:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:66:19-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:67:13-71:29
+action#android.intent.action.MAIN
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:68:17-69
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:68:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:70:17-77
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:70:27-74
+service#com.example.capstone.service.OnClearFromRecentService
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:74:9-76:44
+	android:stopWithTask
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:76:13-41
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:75:13-61
+activity#com.example.capstone.TermsServices
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:78:9-51
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:78:19-48
+activity#com.example.capstone.About
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:79:9-43
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:79:19-40
+activity#com.example.capstone.SearchActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:80:9-52
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:80:19-49
+activity#com.example.capstone.myaccount.ShopCreateFirst
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:81:9-63
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:81:19-60
+activity#com.example.capstone.WizardTutorial
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:82:9-52
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:82:19-49
+activity#com.example.capstone.myaccount.MapViewLocation
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:83:9-63
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:83:19-60
+activity#com.example.capstone.myaccount.MyToolsAdd
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:84:9-58
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:84:19-55
+activity#com.example.capstone.TestActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:100:9-50
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:100:19-47
+receiver#com.example.capstone.receiver.MyReceiver
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:102:9-112:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:102:19-54
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.DATE_CHANGED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET+action:name:android.intent.action.TIME_TICK
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:103:13-111:29
+	android:enabled
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:104:17-39
+	android:exported
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:105:17-40
+action#android.intent.action.TIME_TICK
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:106:17-74
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:106:25-71
+action#android.intent.action.TIME_SET
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:107:17-73
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:107:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:108:17-81
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:108:25-78
+action#android.intent.action.DATE_CHANGED
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:109:17-77
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:109:25-74
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:110:17-79
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:110:25-76
+activity#com.example.capstone.myaccount.MapChange
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:114:9-57
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:114:19-54
+activity#com.example.capstone.ShoppingCart
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:115:9-50
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:115:19-47
+activity#com.example.capstone.ReviewList
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:116:9-48
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:116:19-45
+activity#com.example.capstone.myaccount.SentDetailsPaid
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:117:9-63
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:117:19-60
+activity#com.example.capstone.myaccount.SentDetailsConfirmed
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:118:9-68
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:118:19-65
+activity#com.example.capstone.myaccount.MessagesList
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:119:9-60
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:119:19-57
+activity#com.example.capstone.myaccount.MessagesDirect
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:120:9-62
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:120:19-59
+activity#com.example.capstone.myaccount.Wallet
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:121:9-123:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:121:19-51
+activity#com.example.capstone.myaccount.ReceivedDetailsPaid
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:124:9-67
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:124:19-64
+activity#com.example.capstone.myaccount.ReceivedDetailsConfirmed
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:125:9-72
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:125:19-69
+activity#com.example.capstone.myaccount.ReceivedDetails
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:126:9-63
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:126:19-60
+activity#com.example.capstone.myaccount.SentDetails
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:127:9-59
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:127:19-56
+activity#com.example.capstone.myaccount.Account
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:128:9-55
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:128:19-52
+activity#com.example.capstone.myaccount.MyTools
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:129:9-64
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:129:19-52
+activity#com.example.capstone.myaccount.Notification
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:130:9-60
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:130:19-57
+activity#com.example.capstone.myaccount.Messages
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:131:9-56
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:131:19-53
+activity#com.example.capstone.myaccount.Profile
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:132:9-134:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:132:19-52
+activity#com.example.capstone.MyAccount
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:135:9-56
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:135:19-44
+activity#com.example.capstone.ListItem
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:136:9-46
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:136:19-43
+meta-data#com.google.android.geo.API_KEY
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:138:9-140:55
+	android:value
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:140:13-52
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:139:13-58
+activity#com.example.capstone.Register
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:142:9-46
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:142:19-43
+activity#com.example.capstone.VerificationTimer
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:143:9-55
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:143:19-52
+activity#com.example.capstone.VerificationCode
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:144:9-146:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:144:19-51
+activity#com.example.capstone.VerificationPhone
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:147:9-55
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:147:19-52
+activity#com.example.capstone.Login
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:148:9-150:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:148:19-40
+activity#com.example.capstone.ToolCategoryList
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:151:9-54
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:151:19-51
+activity#com.example.capstone.ToolCategory
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:152:9-50
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:152:19-47
+activity#com.example.capstone.ToolItemCheckout
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:153:9-54
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:153:19-51
+activity#com.example.capstone.ToolItemDetails
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:154:9-53
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:154:19-50
+activity#com.example.capstone.ToolProfile
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:155:9-49
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:155:19-46
+activity#com.example.capstone.ToolDetails
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:156:9-49
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:156:19-46
+activity#com.example.capstone.ToolRequest
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:157:9-49
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:157:19-46
+activity#com.example.capstone.MapsActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:158:9-160:59
+	android:label
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:160:13-56
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:159:13-41
+activity#com.example.capstone.MainActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:161:9-163:20
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:161:19-47
+activity#com.braintreepayments.api.BraintreeBrowserSwitchActivity
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:164:9-175:20
+	android:launchMode
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:166:13-44
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:165:13-84
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:scheme:com.example.capstone.braintree
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:167:13-174:29
+action#android.intent.action.VIEW
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:168:17-69
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:168:25-66
+category#android.intent.category.DEFAULT
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:170:17-76
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:170:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:171:17-78
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:171:27-75
+uses-sdk
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:8:5-10:41
+MERGED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:8:5-10:41
+MERGED from [com.braintreepayments:card-form:3.5.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ac07e8c1d5fdde603d8b35708a5b09fb/jetified-card-form-3.5.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.braintreepayments:card-form:3.5.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ac07e8c1d5fdde603d8b35708a5b09fb/jetified-card-form-3.5.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.material:material:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f1f96acebd100585f1bf145f7a5231f4/material-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f1f96acebd100585f1bf145f7a5231f4/material-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7fa7f001d2d2f29ac56ffaba452f9354/constraintlayout-2.0.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7fa7f001d2d2f29ac56ffaba452f9354/constraintlayout-2.0.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/e98a027b550e5af226250695538cc1b3/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/e98a027b550e5af226250695538cc1b3/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.akexorcist:googledirectionlibrary:1.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/17bf58d09e927be2c298ce3c493ad076/jetified-googledirectionlibrary-1.0.4/AndroidManifest.xml:7:5-9:41
+MERGED from [com.akexorcist:googledirectionlibrary:1.0.4] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/17bf58d09e927be2c298ce3c493ad076/jetified-googledirectionlibrary-1.0.4/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-location:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1affe943969d44fb18db4994836e1557/jetified-play-services-location-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1affe943969d44fb18db4994836e1557/jetified-play-services-location-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:21:5-44
+MERGED from [com.firebase:geofire-android:2.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/18b4b16fad390c375070f06e3ce7568a/jetified-geofire-android-2.1.1/AndroidManifest.xml:2:3-70
+MERGED from [com.firebase:geofire-android:2.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/18b4b16fad390c375070f06e3ce7568a/jetified-geofire-android-2.1.1/AndroidManifest.xml:2:3-70
+MERGED from [de.hdodenhof:circleimageview:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5a76c79e7e37a74eea7bcede2c0ab6e1/jetified-circleimageview-1.2.1/AndroidManifest.xml:5:5-7:41
+MERGED from [de.hdodenhof:circleimageview:1.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5a76c79e7e37a74eea7bcede2c0ab6e1/jetified-circleimageview-1.2.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.balysv:material-ripple:1.0.2] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/22dd95d9f8506acbb3b6d2bb2b013ef5/jetified-material-ripple-1.0.2/AndroidManifest.xml:8:5-10:41
+MERGED from [com.balysv:material-ripple:1.0.2] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/22dd95d9f8506acbb3b6d2bb2b013ef5/jetified-material-ripple-1.0.2/AndroidManifest.xml:8:5-10:41
+MERGED from [com.mikhaellopez:circularimageview:3.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/2c6f2592f0a9e7d24f45fed683c00ff9/jetified-circularimageview-3.2.0/AndroidManifest.xml:7:5-9:41
+MERGED from [com.mikhaellopez:circularimageview:3.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/2c6f2592f0a9e7d24f45fed683c00ff9/jetified-circularimageview-3.2.0/AndroidManifest.xml:7:5-9:41
+MERGED from [pl.droidsonroids.gif:android-gif-drawable:1.2.19] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/586cc679eb74c2b03414386c2e0e3157/jetified-android-gif-drawable-1.2.19/AndroidManifest.xml:5:5-7:41
+MERGED from [pl.droidsonroids.gif:android-gif-drawable:1.2.19] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/586cc679eb74c2b03414386c2e0e3157/jetified-android-gif-drawable-1.2.19/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b41b3a215ed021f62ee02d898cba3947/legacy-support-v4-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b41b3a215ed021f62ee02d898cba3947/legacy-support-v4-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.toptoche.searchablespinner:searchablespinnerlibrary:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/86f467067655f4b425d171b32b5cc6ea/jetified-searchablespinnerlibrary-1.3.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.toptoche.searchablespinner:searchablespinnerlibrary:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/86f467067655f4b425d171b32b5cc6ea/jetified-searchablespinnerlibrary-1.3.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.android.volley:volley:1.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6147a7a0667b0e870c6298896eca9146/jetified-volley-1.1.1/AndroidManifest.xml:7:5-43
+MERGED from [com.android.volley:volley:1.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6147a7a0667b0e870c6298896eca9146/jetified-volley-1.1.1/AndroidManifest.xml:7:5-43
+MERGED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.paypal.android.sdk:paypal-one-touch:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1f7daedda83a3ca3c8601283836d1e92/jetified-paypal-one-touch-2.18.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.paypal.android.sdk:paypal-one-touch:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1f7daedda83a3ca3c8601283836d1e92/jetified-paypal-one-touch-2.18.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.braintreepayments.api:core:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/e9fab44699605bc5780b6408a261e1cc/jetified-core-2.18.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.braintreepayments.api:core:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/e9fab44699605bc5780b6408a261e1cc/jetified-core-2.18.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.braintreepayments:browser-switch:0.1.7] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8177e1abe9e5356892f98b127adeb8b0/jetified-browser-switch-0.1.7/AndroidManifest.xml:7:5-9:41
+MERGED from [com.braintreepayments:browser-switch:0.1.7] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8177e1abe9e5356892f98b127adeb8b0/jetified-browser-switch-0.1.7/AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.browser:browser:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/880d11b6c0395a34d7896d6a9bf33561/browser-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.browser:browser:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/880d11b6c0395a34d7896d6a9bf33561/browser-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ef5c23fa43dc844b37df88a7a1b2427f/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ef5c23fa43dc844b37df88a7a1b2427f/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/d7a9f829cd3577c86345dddde1c6af24/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/d7a9f829cd3577c86345dddde1c6af24/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/104624843ab82bf0f0070bd7ca7488ae/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/104624843ab82bf0f0070bd7ca7488ae/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b5a8dcc7e3db79ae8900be3008b42d9a/jetified-play-services-places-placereport-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-places-placereport:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/b5a8dcc7e3db79ae8900be3008b42d9a/jetified-play-services-places-placereport-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/57f959b3e3b080bd3e570b9d0c950960/jetified-play-services-auth-api-phone-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/57f959b3e3b080bd3e570b9d0c950960/jetified-play-services-auth-api-phone-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/a3ddd709750ec67486e0613b4392bebf/jetified-play-services-auth-base-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/a3ddd709750ec67486e0613b4392bebf/jetified-play-services-auth-base-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/12f1bbf6f42255b5a3fc7fea59cdafa3/jetified-firebase-auth-interop-19.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/12f1bbf6f42255b5a3fc7fea59cdafa3/jetified-firebase-auth-interop-19.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1610fa7d4d8dcf74753b9cee1e272637/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1610fa7d4d8dcf74753b9cee1e272637/jetified-play-services-tasks-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3dd31304fa3897abec167b59287e7e00/jetified-play-services-basement-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3dd31304fa3897abec167b59287e7e00/jetified-play-services-basement-17.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/10bf8424f6b2f6df24d0ac6eeecb0e30/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/10bf8424f6b2f6df24d0ac6eeecb0e30/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8ab4595dd80d53bf4ee1687c97536e5d/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8ab4595dd80d53bf4ee1687c97536e5d/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/373a7638d0aea7747e8332ae7fa32518/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/373a7638d0aea7747e8332ae7fa32518/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f237dcb2da189d03ddc7445d4891e9e7/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f237dcb2da189d03ddc7445d4891e9e7/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c38dedec20a05d5affb598676a66e79d/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c38dedec20a05d5affb598676a66e79d/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3f91fad01bd02baed78ec7b0d5855ef5/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3f91fad01bd02baed78ec7b0d5855ef5/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/d9ce7bac19926a9e6bd2dc4a81099d1e/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/d9ce7bac19926a9e6bd2dc4a81099d1e/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5df40c069446e126ddad5d9255fc1c5d/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5df40c069446e126ddad5d9255fc1c5d/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/9afbbb553d95a6db3e6600621d60ca0d/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/9afbbb553d95a6db3e6600621d60ca0d/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/db9f1abe6b84cce60e3b1e5b4d73e411/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/db9f1abe6b84cce60e3b1e5b4d73e411/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1fbcf6e000228f54cdc1a3337343cda2/media-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1fbcf6e000228f54cdc1a3337343cda2/media-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/10bd7a0a36084a8c146d6e1669cb77f2/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/10bd7a0a36084a8c146d6e1669cb77f2/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cb7384ed093563fd62c0c50e88337911/jetified-activity-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cb7384ed093563fd62c0c50e88337911/jetified-activity-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cbb30162785ac8b55b73ec9b5c24cfeb/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cbb30162785ac8b55b73ec9b5c24cfeb/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/4b7668ba28a7a5c4166d472f0b16d537/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/4b7668ba28a7a5c4166d472f0b16d537/slidingpanelayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f469d81f40a3d6c52349d540db31f4fa/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f469d81f40a3d6c52349d540db31f4fa/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/da28d8956ae0addf7df63ce27863a7b5/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/da28d8956ae0addf7df63ce27863a7b5/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ae6fb67046fa68bedf81c1b9098759ea/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/ae6fb67046fa68bedf81c1b9098759ea/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6a773b42e98d21dcaff633a6ca9773c5/core-1.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6a773b42e98d21dcaff633a6ca9773c5/core-1.3.1/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-components:16.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/157a5ef608afa4aae522cd3df6a94ddb/jetified-firebase-components-16.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/157a5ef608afa4aae522cd3df6a94ddb/jetified-firebase-components-16.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cbaa29f963df67f52870a62d4cf4359d/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/cbaa29f963df67f52870a62d4cf4359d/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/79fb175aa064ede9c74fb584dcf7d199/versionedparcelable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/79fb175aa064ede9c74fb584dcf7d199/versionedparcelable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6c283dd7ca21d3943bea980a8c0c2127/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6c283dd7ca21d3943bea980a8c0c2127/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/bd814a6486739130691b8476700de0b3/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/bd814a6486739130691b8476700de0b3/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/9b7e9ff9fc8eef6aedb208f6530f8105/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/9b7e9ff9fc8eef6aedb208f6530f8105/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/4ba4ece4477e65180e3d4799cbf3908e/lifecycle-runtime-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/4ba4ece4477e65180e3d4799cbf3908e/lifecycle-runtime-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f3a3a99faf9bbb321e7613d44b699bb3/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/f3a3a99faf9bbb321e7613d44b699bb3/lifecycle-viewmodel-2.1.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1bb86eeb1c5d9a3a085a85765170daf2/jetified-savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1bb86eeb1c5d9a3a085a85765170daf2/jetified-savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/df99a974fa1bb5b12dbaca6a5601e706/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/df99a974fa1bb5b12dbaca6a5601e706/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/a9076a1261d1926d6e714ab80d2474a5/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/a9076a1261d1926d6e714ab80d2474a5/lifecycle-livedata-core-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/0bac0aa362a5da50057ffefb39bd087c/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/0bac0aa362a5da50057ffefb39bd087c/core-runtime-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/55bf31807a0b6d96a37e9578ec75f688/jetified-annotation-experimental-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/55bf31807a0b6d96a37e9578ec75f688/jetified-annotation-experimental-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-database-collection:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/550a476b580b6e18cda011d4fdb8ff88/jetified-firebase-database-collection-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-database-collection:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/550a476b580b6e18cda011d4fdb8ff88/jetified-firebase-database-collection-17.0.0/AndroidManifest.xml:5:5-44
+MERGED from [pl.droidsonroids:relinker:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8a18891bfb90c026df39ac0b9dbbd404/jetified-relinker-1.3.1/AndroidManifest.xml:5:5-43
+MERGED from [pl.droidsonroids:relinker:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/8a18891bfb90c026df39ac0b9dbbd404/jetified-relinker-1.3.1/AndroidManifest.xml:5:5-43
+MERGED from [com.braintreepayments.api:visa-checkout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c3608f49e445a5722f71bcdf33e00e50/jetified-visa-checkout-1.0.0/AndroidManifest.xml:8:5-10:41
+MERGED from [com.braintreepayments.api:visa-checkout:1.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c3608f49e445a5722f71bcdf33e00e50/jetified-visa-checkout-1.0.0/AndroidManifest.xml:8:5-10:41
+MERGED from [com.paypal.android.sdk:data-collector:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5680b8ca1b254da7e91b79d50f57995f/jetified-data-collector-2.18.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.paypal.android.sdk:data-collector:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/5680b8ca1b254da7e91b79d50f57995f/jetified-data-collector-2.18.1/AndroidManifest.xml:7:5-9:41
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+		INJECTED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:57:13-59:54
+	android:resource
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:59:17-51
+	android:name
+		ADDED from /Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:58:17-67
+activity#com.braintreepayments.api.threedsecure.ThreeDSecureWebViewActivity
+ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:18:9-20:62
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:21:9-103
+MERGED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:21:9-103
+	android:theme
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:20:13-59
+	android:name
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:19:13-94
+activity#com.braintreepayments.api.dropin.DropInActivity
+ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:21:9-23:64
+	android:theme
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:23:13-61
+	android:name
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:22:13-75
+activity#com.braintreepayments.api.dropin.AddCardActivity
+ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:24:9-26:65
+	android:theme
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:26:13-62
+	android:name
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:25:13-76
+activity#com.braintreepayments.api.dropin.VaultManagerActivity
+ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:27:9-29:70
+	android:theme
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:29:13-67
+	android:name
+		ADDED from [com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:28:13-81
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:28:9-32
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:33:9-36:110
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:35:13-36
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:34:13-89
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:33:9-39:19
+MERGED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:33:9-39:19
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:32:9-36:35
+MERGED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:32:9-36:35
+	android:exported
+		ADDED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:31:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:36:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:34:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:30:13-84
+meta-data#com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar
+ADDED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:32:13-34:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:34:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:33:17-109
+activity#com.google.firebase.auth.internal.FederatedSignInActivity
+ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:24:9-31:50
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:26:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:28:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:27:13-36
+	android:permission
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:29:13-102
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:30:13-72
+	tools:replace
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:31:13-47
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:25:13-85
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:36:13-38:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:38:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:37:17-109
+meta-data#com.google.firebase.components:com.google.firebase.storage.StorageRegistrar
+ADDED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:34:17-107
+meta-data#com.google.android.gms.version
+ADDED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:12:9-14:69
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3dd31304fa3897abec167b59287e7e00/jetified-play-services-basement-17.0.0/AndroidManifest.xml:23:9-25:69
+MERGED from [com.google.android.gms:play-services-basement:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/3dd31304fa3897abec167b59287e7e00/jetified-play-services-basement-17.0.0/AndroidManifest.xml:23:9-25:69
+	android:value
+		ADDED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:14:13-66
+	android:name
+		ADDED from [com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:13:13-58
+activity#com.braintreepayments.api.AndroidPayActivity
+ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:15:9-17:62
+	android:theme
+		ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:17:13-59
+	android:name
+		ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:16:13-72
+activity#com.braintreepayments.api.GooglePaymentActivity
+ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:18:9-20:62
+	android:theme
+		ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:20:13-59
+	android:name
+		ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:19:13-75
+service#com.braintreepayments.api.internal.AnalyticsIntentService
+ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:23:9-93
+	android:name
+		ADDED from [com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:23:18-90
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:26:9-30:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:28:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:29:13-37
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:30:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:27:13-77
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:23:9-26:75
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:25:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:26:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:24:13-79

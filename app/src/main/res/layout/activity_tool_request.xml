@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ToolRequest">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.0"
+        android:background="?colorPrimary"
+        android:minHeight="?actionBarSize"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:logo="@drawable/ic_back"
+        app:theme="@style/ToolBarStyle" />
+    <TextView
+        android:id="@+id/txtvhtypevw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginRight="20dp"
+        android:layout_weight="0"
+        android:text="VEHICLE TYPE" />
+    <EditText
+        android:id="@+id/txtvehicletype"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="20dp"
+        android:layout_weight="0.0"
+        android:background="@drawable/input_outline"
+        android:drawableLeft="@drawable/ic_car"
+        android:ems="10"
+
+        android:gravity="right"
+        android:inputType="text"
+        android:padding="12dp" />
+    <TextView
+        android:id="@+id/txttrnstypevw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginRight="20dp"
+        android:layout_weight="0"
+        android:text="TRANSACTION TYPE" />
+    <EditText
+        android:id="@+id/txttrnstype"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginRight="20dp"
+        android:layout_weight="0.0"
+        android:background="@drawable/input_outline"
+        android:drawableLeft="@drawable/ic_transaction"
+        android:ems="10"
+
+        android:gravity="right"
+        android:inputType="text"
+        android:padding="12dp" />
+    <TextView
+        android:id="@+id/txtmsgview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginRight="20dp"
+        android:layout_weight="0"
+        android:text="MESSAGE" />
+    <EditText
+        android:id="@+id/txtmsg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_weight="0"
+        android:background="@drawable/input_outline"
+        android:ems="10"
+
+        android:gravity="right"
+        android:inputType="textMultiLine"
+        android:lines="3"
+        android:padding="12dp" />
+    <Button
+        android:id="@+id/btnRequest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:layout_weight="0.0"
+        android:background="@drawable/btndesigncirc"
+        android:padding="10dp"
+        android:text="REQUEST"
+        android:textColor="@color/colorwhite"
+        android:textSize="18.0sp" />
+</LinearLayout>

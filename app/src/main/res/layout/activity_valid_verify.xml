@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:contentInsetStartWithNavigation="0dp"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <RelativeLayout
+        android:id="@+id/card_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@color/colorPrimary"
+        android:layout_weight="0.0">
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_login"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+
+            app:cardBackgroundColor="#ffffffff"
+            app:cardCornerRadius="4dp"
+            app:cardElevation="0dp"
+            app:cardUseCompatPadding="false">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical" />
+
+            <ScrollView
+                android:id="@+id/scrollview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="20dp"
+                        android:orientation="vertical"
+                        android:padding="24dp">
+
+                        <LinearLayout
+                            android:id="@+id/lnImgVerify"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/textViewname14"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginBottom="5dp"
+                                android:background="@color/colorPrimary"
+                                android:gravity="center"
+                                android:paddingTop="5dp"
+                                android:paddingBottom="5dp"
+                                android:text="VALID IDENTIFICATION CARD"
+                                android:textColor="@color/white" />
+
+                            <TextView
+                                android:id="@+id/textViewname17"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginBottom="5dp"
+                                android:text="PLEASE SELECT ID CARD TYPE:" />
+
+                            <EditText
+                                android:id="@+id/txtcardtype"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginBottom="20dp"
+                                android:background="@drawable/input_outline"
+                                android:drawableLeft="@drawable/ic_credit_card"
+                                android:ems="10"
+                                android:focusable="false"
+                                android:gravity="right"
+                                android:inputType="text"
+                                android:padding="12dp" />
+
+                            <Button
+                                android:id="@+id/btnImgValidid"
+                                android:layout_width="wrap_content"
+                                android:layout_height="25dp"
+                                android:layout_gravity="center_horizontal"
+                                android:background="@color/white"
+                                android:drawableRight="@drawable/bt_ic_camera"
+                                android:text="UPLOAD PHOTO "
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:id="@+id/imgviewImgValidid"
+                                android:layout_width="match_parent"
+                                android:layout_height="140dp"
+                                app:srcCompat="@drawable/imageupload1" />
+
+                            <TextView
+                                android:id="@+id/textViewname15"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginBottom="5dp"
+                                android:background="@color/colorPrimary"
+                                android:gravity="center"
+                                android:paddingTop="5dp"
+                                android:paddingBottom="5dp"
+                                android:text="TAKE A PICTURE OF YOUR FACE"
+                                android:textColor="@color/white" />
+
+                            <Button
+                                android:id="@+id/btnImgselfie"
+                                android:layout_width="wrap_content"
+                                android:layout_height="25dp"
+                                android:layout_gravity="center_horizontal"
+                                android:background="@color/white"
+                                android:drawableRight="@drawable/bt_ic_camera"
+                                android:text="UPLOAD PHOTO "
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:id="@+id/imgviewImgselfie"
+                                android:layout_width="match_parent"
+                                android:layout_height="140dp"
+                                app:srcCompat="@drawable/imageupload1" />
+
+                            <TextView
+                                android:id="@+id/textViewname16"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginBottom="5dp"
+                                android:background="@color/colorPrimary"
+                                android:gravity="center"
+                                android:paddingTop="5dp"
+                                android:paddingBottom="5dp"
+                                android:text="TAKE A PICTURE WITH YOUR ID"
+                                android:textColor="@color/white" />
+
+                            <Button
+                                android:id="@+id/btnImgselfie2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="25dp"
+                                android:layout_gravity="center_horizontal"
+                                android:background="@color/white"
+                                android:drawableRight="@drawable/bt_ic_camera"
+                                android:text="UPLOAD PHOTO "
+                                android:textStyle="bold" />
+
+                            <ImageView
+                                android:id="@+id/imgviewImgselfie2"
+                                android:layout_width="match_parent"
+                                android:layout_height="140dp"
+                                app:srcCompat="@drawable/imageupload1" />
+                        </LinearLayout>
+
+                             </LinearLayout>
+                    <Button
+                        android:id="@+id/btnupdate"
+                        android:layout_marginLeft="5dp"
+                        android:layout_marginRight="5dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/btn_rounded_primary"
+                        android:drawableTint="@color/white"
+                        android:paddingLeft="20dp"
+                        android:paddingRight="20dp"
+                        android:text=" UPDATE "
+                        android:textColor="@color/white" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/spacing_middle"
+                        android:layout_marginTop="2dp"
+
+                       />
+
+                </LinearLayout>
+            </ScrollView>
+
+            </androidx.cardview.widget.CardView>
+
+
+
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

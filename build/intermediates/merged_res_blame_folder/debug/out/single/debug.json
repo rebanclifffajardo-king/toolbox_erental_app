@@ -1,0 +1,1918 @@
+[
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_star.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/star.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_domain.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_domain.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_list_item.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_list_item.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_logo_round.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/logo_round.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_profile.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_line_dash_grey_20.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/line_dash_grey_20.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_type.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-mdpi/ic_type.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_bottom_navigation_shifting.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_bottom_navigation_shifting.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_car1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_car1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_movie.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_movie.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_date.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_date.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_wallet1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_wallet1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_confirmation_number.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_confirmation_number.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_22.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_22.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/anim_move_right_out_activity.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/anim/move_right_out_activity.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_delivery.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_delivery.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/xml_network_security_config.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/xml/network_security_config.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_13.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_13.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shoppingcart_img.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shoppingcart_img.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_plant_5.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_plant_5.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rounded_red.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rounded_red.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_chat_received.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_chat_received.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_all1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_all1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_chat.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_chat.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_pending1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_pending1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_top1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/top1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_notif.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_notif.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_woodworking1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_woodworking1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_quantity.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_quantity.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_splash.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/font_opensanslight.otf.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/font/opensanslight.otf"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_add.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_add.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_tool_question.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_tool_question.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_product_mine.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_product_mine.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_delivery1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_delivery1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_map_change.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_map_change.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btndesigncirc.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btndesigncirc.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_20.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_20.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_sent_details_confirmed.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_sent_details_confirmed.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_rating.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_rating.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_wallet.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_wallet.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_1.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_1.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_no_image.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_no_image.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_shopping_cart.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_shopping_cart.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_wizard_1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_wizard_1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/font_helveticaneuelight.otf.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/font/helveticaneuelight.otf"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_received_details_paid.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_received_details_paid.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_teal.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_teal.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_checkout.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_checkout.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_15.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_15.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_search.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_search.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_baseline_directions_car_24.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_baseline_directions_car_24.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_news.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_news.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_type.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-hdpi/ic_type.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_launcher_background.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_welding1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_welding1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rounded_teal.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rounded_teal.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_bluebutton_bg.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/bluebutton_bg.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_transfer_paypal.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_transfer_paypal.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_stack_menu.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_stack_menu.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-v24_avatar.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable-v24/avatar.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_type.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_type.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-mdpi/ic_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_notif.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_notif.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_my_tools.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_my_tools.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_transfer_success.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_transfer_success.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_event.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_event.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_mytools.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_mytools.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_display.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_display.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_26.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_26.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_phone_verified.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_phone_verified.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_tool_question.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_tool_question.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/anim_mytransition.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/anim/mytransition.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_toolbar_white.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/toolbar_white.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_near_me.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_near_me.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_include_drawer_header_news.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/include_drawer_header_news.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_wizard_3.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_wizard_3.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_topup_success.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_topup_success.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_logo_round_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/logo_round_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_master_card.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_master_card.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/anim_move_left_in_activity.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/anim/move_left_in_activity.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_check_circle.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_item_empty_small.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/item_empty_small.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_message_list_activity.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/message_list_activity.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_my_account.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_my_account.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_tool_icon2.gif.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/tool_icon2.gif"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_mytrans.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_mytrans.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_verify_o_t_p.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_verify_o_t_p.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_header_polygon.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_header_polygon.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_19.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_19.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_sent_confirmed.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_sent_confirmed.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_condition.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_condition.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_mytools.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-hdpi/ic_mytools.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_mytools.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-mdpi/ic_mytools.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_received.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_received.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_minus.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_message.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_message.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_whatshot.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_whatshot.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_tool_question.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-ldpi/ic_tool_question.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_navigation_drawer_news.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_navigation_drawer_news.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_call.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_call.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_bottom2.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/bottom2.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_color_state_white_2.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/color_state_white_2.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_person.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_person.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_messages_direct.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_messages_direct.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_about.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_about.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_verificationimg.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/verificationimg.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_verified_user.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_verified_user.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rounded_green.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rounded_green.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_user_verified.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_user_verified.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/font_montserratalternatesextrabold.otf.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/font/montserratalternatesextrabold.otf"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_5.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_5.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_pie.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/pie.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_filter.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_car_small.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_car_small.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_message_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/message_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_phone.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_gear.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_gear.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_handtool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_handtool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_person_add.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_person_add.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_repair.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_repair.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_7.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_7.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_tool_item_details.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_tool_item_details.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_whitebutton_bg.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/whitebutton_bg.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_contact_spinner_row_nothing_selected.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/contact_spinner_row_nothing_selected.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_accessibility.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_accessibility.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_filter_graph.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_filter_graph.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_logout.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_mytools.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-ldpi/ic_mytools.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_edit.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_child_friendly.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_child_friendly.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-anydpi-v24_ic_tool_question.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-anydpi-v24/ic_tool_question.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_messages.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_messages.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_rounded_rectangle_orange.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/rounded_rectangle_orange.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_circle.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_circle.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_minus.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-hdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_filter_pie.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_filter_pie.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_3.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_3.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_chat_other.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_chat_other.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_color_state_white_1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/color_state_white_1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_9.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_9.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_order_opt.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_order_opt.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_2.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_2.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_location1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_location1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_received_confirmed.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_received_confirmed.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_expand_arrow.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_expand_arrow.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_tool_small.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_tool_small.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_launcher_background_transparent.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_launcher_background_transparent.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_tool_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/tool_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_6.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_6.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_car.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_car.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_electric1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_electric1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_file_download.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_file_download.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_shop_create_first.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_shop_create_first.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_tool_request.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_tool_request.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_tool_profile.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_tool_profile.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_repair1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_repair1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shop_product_card.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shop_product_card.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_error_outline.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_error_outline.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_test.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_test.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_all.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_all.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_custom_marker_view.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/custom_marker_view.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_automotive1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_automotive1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_delete.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_delete.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_create.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_create.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_transaction.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_transaction.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_paypal.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_paypal.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_sent_pending.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_sent_pending.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_brand.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_brand.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_terms_services.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_terms_services.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_rounded_rectangle_blue.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/rounded_rectangle_blue.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_sent_paid.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_sent_paid.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_notif_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/notif_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_25.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_25.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_arrow_drop.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_arrow_drop.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_add_review.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_add_review.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_star.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_star.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-anydpi-v24_ic_mytools.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-anydpi-v24/ic_mytools.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_tool_category.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_tool_category.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_bg_gradient_soft.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/bg_gradient_soft.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_bar.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/bar.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_compressor1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_compressor1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_review.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_review.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_reban.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_reban.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_weekend.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_weekend.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_accessories1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_accessories1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-anydpi-v24_ic_tool.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-anydpi-v24/ic_tool.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_10.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_10.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_chevron_right.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_my_tools_add.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_my_tools_add.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_wallet.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/wallet.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_add_item.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_add_item.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_code_verification.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_code_verification.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_mic.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_mic.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_photo_female_6.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/photo_female_6.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_item_history.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_item_history.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shop_category_card_no.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shop_category_card_no.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_log.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_log.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_my_account.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_my_account.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_11.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_11.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_paid.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_paid.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_type.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-ldpi/ic_type.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_1.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_1.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_8.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_8.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_24.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_24.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_maps.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_maps.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_primary_outline.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_primary_outline.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rounded_primary.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rounded_primary.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_include_card_view_search_bar.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/include_card_view_search_bar.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_sent.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_sent.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shoppingcart.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shoppingcart.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shop_product_card_mytool.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shop_product_card_mytool.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shop_item.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shop_item.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_14.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_14.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_toolstorage.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_toolstorage.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_warning.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_warning.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_transfer_money.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_transfer_money.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_handtool1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_handtool1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-anydpi-v24_ic_minus.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-anydpi-v24/ic_minus.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rounded_white.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rounded_white.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_vacuum1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_vacuum1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_restaurant.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_restaurant.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_search.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_search.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/font_opensansextrabold.otf.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/font/opensansextrabold.otf"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_progress.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_progress.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shop_nearby_card.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shop_nearby_card.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_bg_gradient_very_soft.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/bg_gradient_very_soft.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_help.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_help.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_car.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_car.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_wallet.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_wallet.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_23.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_23.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_tool_background.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_tool_background.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_maps.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_maps.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_messages_list.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_messages_list.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_classification.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_classification.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_request_return.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_request_return.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_done.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_done.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_plant_4.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_plant_4.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_12.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_12.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_my_tools.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_my_tools.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_bg_multi_selection.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/bg_multi_selection.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_shop.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_shop.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_peso_.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_peso_.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_teal_outline.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_teal_outline.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_item_status.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_item_status.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_wallet.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_wallet.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_question.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_question.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_chat_me.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_chat_me.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_30.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_30.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_light.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_light.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_top2.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/top2.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_eye.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_search_map.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_search_map.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_cart.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_cart.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_term_of_services.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_term_of_services.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_tool_question.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-hdpi/ic_tool_question.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_red.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_red.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_others.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_others.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_denied.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_denied.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_devices.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_devices.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_received_details_confirmed.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_received_details_confirmed.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_8.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_8.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_cart_setting.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_cart_setting.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_10.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_10.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_profile.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_placeholder.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_placeholder.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_accessories.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_accessories.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_others1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_others1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_renteditem.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_renteditem.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_tool_category_list.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_tool_category_list.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_stepper_wizard.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_stepper_wizard.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_red_outline.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_red_outline.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_toolbox.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/toolbox.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_close.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_change_map.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_change_map.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_credit_card.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_credit_card.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_imageupload1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/imageupload1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_received_paid.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_received_paid.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_money.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_money.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_wizard_tutorial.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_wizard_tutorial.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/xml_file_paths.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/debug/res/xml/file_paths.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_result_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/result_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_tool_list.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_tool_list.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_input_outline_clear.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/input_outline_clear.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_info.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_info.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_wizard_2.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_wizard_2.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_about.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_about.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_map_view_location.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_map_view_location.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_bargraph.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_bargraph.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_received_pending.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_received_pending.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_4.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_4.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_automotive.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_automotive.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_sent_details_paid.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_sent_details_paid.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_welding.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_welding.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_woodworking.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_woodworking.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_search_setting.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_search_setting.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_cart_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/cart_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_login.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_dialog_payment_success.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_dialog_payment_success.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_highlight.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_highlight.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_photo_female_8.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/photo_female_8.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_type.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_type.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_transfer.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_transfer.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_bottom1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/bottom1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_product_more.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_product_more.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_category.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_category.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_check_wallet.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_check_wallet.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_mytools.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_mytools.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/font_montserratalternateslight.otf.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/font/montserratalternateslight.otf"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_input_outline.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/input_outline.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_repair2.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_repair2.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_review_list.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_review_list.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_powertool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_powertool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/xml_filepaths.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/debug/res/xml/filepaths.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_item_pie.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_item_pie.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_logo_round_tool_blue.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/logo_round_tool_blue.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_notification.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_notification.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_27.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_27.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_password.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_password.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_grey_black.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_grey_black.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_black_grey.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_black_grey.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_menu.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_menu.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_minus.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-mdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_filter_item.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_filter_item.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_toolstorage1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_toolstorage1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xhdpi_ic_mytools.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xhdpi/ic_mytools.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_edit_text_round_bg_outline.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/edit_text_round_bg_outline.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_material_bg_1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/material_bg_1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_21.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_21.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_remove.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_remove.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_delete.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_name.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_name.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_verification_code.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_verification_code.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_toolbox1.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/toolbox1.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_logo_tb.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/logo_tb.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_sent_details.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_sent_details.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_mail_verified.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_mail_verified.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_4.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_4.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_blue.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_blue.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_main.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-hdpi_ic_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-hdpi/ic_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_minus.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_pending.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_pending.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_back.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_back.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_29.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_29.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_book.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_book.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_account.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_account.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_order_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/order_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_search.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_search.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_sales.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_sales.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_filter_shop.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_filter_shop.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_mastercard_new.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_mastercard_new.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_returned.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_returned.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_received_details.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_received_details.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_add.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_add.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_compressor.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_compressor.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_home.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_return_items.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_return_items.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-mdpi_ic_tool_question.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-mdpi/ic_tool_question.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_done.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_done.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_item_empty_smaller.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/item_empty_smaller.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_request.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_request.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_shape_rect_outline.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/shape_rect_outline.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_music.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_music.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_search_wallet.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_search_wallet.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_new.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_new.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_tool_question.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_tool_question.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_location.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_location.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_photo_female_5.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/photo_female_5.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_terms_serv.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_terms_serv.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_question.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_question.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_question.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_question.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_tool_item_checkout.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_tool_item_checkout.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_verification_phone.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_verification_phone.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_register.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_register.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_bg_polygon.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/bg_polygon.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_remarks.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_remarks.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_seek_thumb_accent.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/seek_thumb_accent.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_wizard_4.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_wizard_4.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_purchased.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_purchased.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_arrow_downward.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_arrow_downward.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_chat_sent.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_chat_sent.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_5.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_5.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxxhdpi_ic_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxxhdpi/ic_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_splash_logo1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/splash_logo1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_18.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_18.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-anydpi-v24_ic_type.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-anydpi-v24/ic_type.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_minus.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-ldpi/ic_minus.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_settings.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_review_name.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_review_name.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_vacuum.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_vacuum.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_sent.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_sent.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_detailed.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_detailed.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_face.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_face.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_28.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_28.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_type1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_type1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_blank.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_blank.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shop_category.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shop_category.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_return.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_return.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_approved1.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_approved1.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/menu_menu_wallet.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/menu/menu_wallet.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_powertool1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_powertool1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_tool_details.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_tool_details.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_tool_icon.gif.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/tool_icon.gif"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_7.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_7.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_marker2.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/marker2.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_cod.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_cod.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_approved.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_approved.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_dialog_password_change.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/dialog_password_change.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_shopping_cart.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_shopping_cart.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_format_list_bulleted.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_format_list_bulleted.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_pool.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_pool.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_profile.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_profile.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/font_productsansbold.otf.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/font/productsansbold.otf"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_add_circle.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_add_circle.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_rounded_rectangle_white.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/rounded_rectangle_white.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_17.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_17.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-ldpi_ic_tool.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-ldpi/ic_tool.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_3.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_3.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_badge.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/badge.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_rate_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/rate_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_edititem.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_edititem.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/font_productsansregular.otf.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/font/productsansregular.otf"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_toolbar.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/toolbar.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btndesigncircred.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btndesigncircred.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_piechart.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_piechart.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_img_number_verification.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/img_number_verification.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_peso1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_peso1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_include_card_view_search_bar_filter.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/include_card_view_search_bar_filter.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_shape_circle.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/shape_circle.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_shop_6.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_shop_6.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_view.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_view.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_photo_camera.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_photo_camera.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_2.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_2.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_error.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_error.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_image_16.jpg.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/image_16.jpg"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_verification_timer.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_verification_timer.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_minus.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_minus.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_circle_close.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_circle_close.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_my_account.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_my_account.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/anim_move_right_in_activity.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/anim/move_right_in_activity.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_schedule.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_schedule.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_electric.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_electric.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_activity_valid_verify.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/activity_valid_verify.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable-xxhdpi_ic_type.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/generated/res/pngs/debug/drawable-xxhdpi/ic_type.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_inbox.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_inbox.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_gear1.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_gear1.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_selected.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_selected.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_trans_empty.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/trans_empty.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_receive.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_receive.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_messages.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_messages.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_notification.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/anim_move_left_out_activity.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/anim/move_left_out_activity.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_icon_home.png.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/icon_home.png"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_ic_more_vert.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/ic_more_vert.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_fragment_paypal_success.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/fragment_paypal_success.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/layout_item_shop_category_card.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/layout/item_shop_category_card.xml"
+    },
+    {
+        "merged": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/build/intermediates/res/merged/debug/drawable_btn_rect_grey.xml.flat",
+        "source": "/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/res/drawable/btn_rect_grey.xml"
+    }
+]

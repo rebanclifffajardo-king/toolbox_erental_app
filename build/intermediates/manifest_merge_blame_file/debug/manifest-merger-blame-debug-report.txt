@@ -1,0 +1,519 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.capstone"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="30" />
+9-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml
+10    <!--
+11         The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+12         Google Maps Android API v2, but you must specify either coarse or fine
+13         location permissions for the "MyLocation" functionality.
+14    -->
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:9:5-79
+15-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:9:22-76
+16    <!--
+17         The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+18         Google Maps Android API v2, but you must specify either coarse or fine
+19         location permissions for the "MyLocation" functionality.
+20    -->
+21    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+21-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:15:5-98
+21-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:15:22-95
+22    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+22-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:16:5-81
+22-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:16:22-78
+23    <uses-permission android:name="android.permission.INTERNET" />
+23-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:17:5-67
+23-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:17:22-64
+24    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+24-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:18:5-80
+24-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:18:22-77
+25    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+25-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:19:5-81
+25-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:19:22-78
+26    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+26-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:18:5-80
+26-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:18:22-77
+27    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+27-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:21:5-79
+27-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:21:22-76
+28    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+28-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:22:5-78
+28-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:22:22-75
+29    <uses-permission android:name="android.permission.WAKE_LOCK" />
+29-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:23:5-68
+29-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:23:22-65
+30    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+30-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:24:5-71
+30-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:24:22-68
+31    <uses-permission android:name="android.permission.READ_PROFILE" />
+31-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:25:5-71
+31-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:25:22-68
+32    <uses-permission android:name="android.permission.READ_CONTACTS" />
+32-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:26:5-72
+32-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:26:22-69
+33    <uses-permission android:name="android.permission.CALL_PHONE" />
+33-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:27:5-69
+33-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:27:22-66
+34
+35    <uses-feature
+35-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:29:5-31:35
+36        android:name="android.hardware.camera"
+36-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:30:9-47
+37        android:required="true" />
+37-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:31:9-32
+38    <uses-feature
+38-->[com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:26:5-28:35
+39        android:glEsVersion="0x00020000"
+39-->[com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:27:9-41
+40        android:required="true" />
+40-->[com.google.android.gms:play-services-maps:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/06e2bdb8d8a8e821cc9186af16df6cc6/jetified-play-services-maps-17.0.0/AndroidManifest.xml:28:9-32
+41
+42    <application
+42-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:33:5-176:19
+43        android:allowBackup="true"
+43-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:34:9-35
+44        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+44-->[androidx.core:core:1.3.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/6a773b42e98d21dcaff633a6ca9773c5/core-1.3.1/AndroidManifest.xml:24:18-86
+45        android:debuggable="true"
+46        android:icon="@mipmap/ic_launcher"
+46-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:35:9-43
+47        android:label="@string/app_name"
+47-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:36:9-41
+48        android:roundIcon="@mipmap/ic_launcher_round"
+48-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:37:9-54
+49        android:supportsRtl="true"
+49-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:38:9-35
+50        android:testOnly="true"
+51        android:theme="@style/Theme.Capstone"
+51-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:39:9-46
+52        android:usesCleartextTraffic="true" >
+52-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:40:9-44
+53        <activity android:name="com.example.capstone.TransferPaypal" >
+53-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:41:9-43:20
+53-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:41:19-49
+54        </activity>
+55        <activity android:name="com.example.capstone.myaccount.ItemPieActivity" />
+55-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:44:9-72
+55-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:44:19-60
+56        <activity android:name="com.example.capstone.myaccount.SalesActivity" />
+56-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:45:9-70
+56-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:45:19-58
+57        <activity android:name="com.example.capstone.myaccount.ItemHistory" />
+57-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:46:9-68
+57-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:46:19-56
+58
+59        <uses-library
+59-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:48:9-50:40
+60            android:name="org.apache.http.legacy"
+60-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:49:13-50
+61            android:required="false" />
+61-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:50:13-37
+62
+63        <provider
+64            android:name="androidx.core.content.FileProvider"
+64-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:53:13-62
+65            android:authorities="com.example.capstone.provider"
+65-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:54:13-60
+66            android:exported="false"
+66-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:55:13-37
+67            android:grantUriPermissions="true" >
+67-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:56:13-47
+68            <meta-data
+68-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:57:13-59:54
+69                android:name="android.support.FILE_PROVIDER_PATHS"
+69-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:58:17-67
+70                android:resource="@xml/file_paths" />
+70-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:59:17-51
+71        </provider>
+72
+73        <activity android:name="com.example.capstone.myaccount.ValidVerify" />
+73-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:62:9-59
+73-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:62:19-56
+74        <activity android:name="com.example.capstone.TransferMoney" />
+74-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:63:9-51
+74-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:63:19-48
+75        <activity android:name="com.example.capstone.SearchMapActivity" />
+75-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:64:9-55
+75-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:64:19-52
+76        <activity android:name="com.example.capstone.myaccount.CheckWallet" />
+76-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:65:9-59
+76-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:65:19-56
+77        <activity android:name="com.example.capstone.Splash" >
+77-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:66:9-72:20
+77-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:66:19-41
+78            <intent-filter>
+78-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:67:13-71:29
+79                <action android:name="android.intent.action.MAIN" />
+79-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:68:17-69
+79-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:68:25-66
+80
+81                <category android:name="android.intent.category.LAUNCHER" />
+81-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:70:17-77
+81-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:70:27-74
+82            </intent-filter>
+83        </activity>
+84
+85        <service
+85-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:74:9-76:44
+86            android:name="com.example.capstone.service.OnClearFromRecentService"
+86-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:75:13-61
+87            android:stopWithTask="false" />
+87-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:76:13-41
+88
+89        <activity android:name="com.example.capstone.TermsServices" />
+89-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:78:9-51
+89-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:78:19-48
+90        <activity android:name="com.example.capstone.About" />
+90-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:79:9-43
+90-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:79:19-40
+91        <activity android:name="com.example.capstone.SearchActivity" />
+91-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:80:9-52
+91-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:80:19-49
+92        <activity android:name="com.example.capstone.myaccount.ShopCreateFirst" />
+92-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:81:9-63
+92-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:81:19-60
+93        <activity android:name="com.example.capstone.WizardTutorial" />
+93-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:82:9-52
+93-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:82:19-49
+94        <activity android:name="com.example.capstone.myaccount.MapViewLocation" />
+94-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:83:9-63
+94-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:83:19-60
+95        <activity android:name="com.example.capstone.myaccount.MyToolsAdd" />
+95-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:84:9-58
+95-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:84:19-55
+96
+97        <uses-library
+97-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:48:9-50:40
+98            android:name="org.apache.http.legacy"
+98-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:49:13-50
+99            android:required="false" />
+99-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:50:13-37
+100
+101        <provider
+102            android:name="androidx.core.content.FileProvider"
+102-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:53:13-62
+103            android:authorities="com.example.capstone.provider"
+103-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:54:13-60
+104            android:exported="false"
+104-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:55:13-37
+105            android:grantUriPermissions="true" >
+105-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:56:13-47
+106            <meta-data
+106-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:57:13-59:54
+107                android:name="android.support.FILE_PROVIDER_PATHS"
+107-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:58:17-67
+108                android:resource="@xml/file_paths" />
+108-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:59:17-51
+109        </provider>
+110
+111        <activity android:name="com.example.capstone.TestActivity" />
+111-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:100:9-50
+111-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:100:19-47
+112
+113        <receiver android:name="com.example.capstone.receiver.MyReceiver" >
+113-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:102:9-112:20
+113-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:102:19-54
+114            <intent-filter
+114-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:103:13-111:29
+115                android:enabled="true"
+115-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:104:17-39
+116                android:exported="true" >
+116-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:105:17-40
+117                <action android:name="android.intent.action.TIME_TICK" />
+117-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:106:17-74
+117-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:106:25-71
+118                <action android:name="android.intent.action.TIME_SET" />
+118-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:107:17-73
+118-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:107:25-70
+119                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+119-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:108:17-81
+119-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:108:25-78
+120                <action android:name="android.intent.action.DATE_CHANGED" />
+120-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:109:17-77
+120-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:109:25-74
+121                <action android:name="android.intent.action.BOOT_COMPLETED" />
+121-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:110:17-79
+121-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:110:25-76
+122            </intent-filter>
+123        </receiver>
+124
+125        <activity android:name="com.example.capstone.myaccount.MapChange" />
+125-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:114:9-57
+125-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:114:19-54
+126        <activity android:name="com.example.capstone.ShoppingCart" />
+126-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:115:9-50
+126-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:115:19-47
+127        <activity android:name="com.example.capstone.ReviewList" />
+127-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:116:9-48
+127-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:116:19-45
+128        <activity android:name="com.example.capstone.myaccount.SentDetailsPaid" />
+128-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:117:9-63
+128-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:117:19-60
+129        <activity android:name="com.example.capstone.myaccount.SentDetailsConfirmed" />
+129-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:118:9-68
+129-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:118:19-65
+130        <activity android:name="com.example.capstone.myaccount.MessagesList" />
+130-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:119:9-60
+130-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:119:19-57
+131        <activity android:name="com.example.capstone.myaccount.MessagesDirect" />
+131-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:120:9-62
+131-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:120:19-59
+132        <activity android:name="com.example.capstone.myaccount.Wallet" >
+132-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:121:9-123:20
+132-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:121:19-51
+133        </activity>
+134        <activity android:name="com.example.capstone.myaccount.ReceivedDetailsPaid" />
+134-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:124:9-67
+134-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:124:19-64
+135        <activity android:name="com.example.capstone.myaccount.ReceivedDetailsConfirmed" />
+135-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:125:9-72
+135-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:125:19-69
+136        <activity android:name="com.example.capstone.myaccount.ReceivedDetails" />
+136-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:126:9-63
+136-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:126:19-60
+137        <activity android:name="com.example.capstone.myaccount.SentDetails" />
+137-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:127:9-59
+137-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:127:19-56
+138        <activity android:name="com.example.capstone.myaccount.Account" />
+138-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:128:9-55
+138-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:128:19-52
+139        <activity android:name="com.example.capstone.myaccount.MyTools" />
+139-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:129:9-64
+139-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:129:19-52
+140        <activity android:name="com.example.capstone.myaccount.Notification" />
+140-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:130:9-60
+140-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:130:19-57
+141        <activity android:name="com.example.capstone.myaccount.Messages" />
+141-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:131:9-56
+141-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:131:19-53
+142        <activity android:name="com.example.capstone.myaccount.Profile" >
+142-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:132:9-134:20
+142-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:132:19-52
+143        </activity>
+144        <activity android:name="com.example.capstone.MyAccount" />
+144-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:135:9-56
+144-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:135:19-44
+145        <activity android:name="com.example.capstone.ListItem" />
+145-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:136:9-46
+145-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:136:19-43
+146
+147        <meta-data
+147-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:138:9-140:55
+148            android:name="com.google.android.geo.API_KEY"
+148-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:139:13-58
+149            android:value="@string/google_maps_key" />
+149-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:140:13-52
+150
+151        <activity android:name="com.example.capstone.Register" />
+151-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:142:9-46
+151-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:142:19-43
+152        <activity android:name="com.example.capstone.VerificationTimer" />
+152-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:143:9-55
+152-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:143:19-52
+153        <activity android:name="com.example.capstone.VerificationCode" >
+153-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:144:9-146:20
+153-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:144:19-51
+154        </activity>
+155        <activity android:name="com.example.capstone.VerificationPhone" />
+155-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:147:9-55
+155-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:147:19-52
+156        <activity android:name="com.example.capstone.Login" >
+156-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:148:9-150:20
+156-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:148:19-40
+157        </activity>
+158        <activity android:name="com.example.capstone.ToolCategoryList" />
+158-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:151:9-54
+158-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:151:19-51
+159        <activity android:name="com.example.capstone.ToolCategory" />
+159-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:152:9-50
+159-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:152:19-47
+160        <activity android:name="com.example.capstone.ToolItemCheckout" />
+160-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:153:9-54
+160-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:153:19-51
+161        <activity android:name="com.example.capstone.ToolItemDetails" />
+161-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:154:9-53
+161-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:154:19-50
+162        <activity android:name="com.example.capstone.ToolProfile" />
+162-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:155:9-49
+162-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:155:19-46
+163        <activity android:name="com.example.capstone.ToolDetails" />
+163-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:156:9-49
+163-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:156:19-46
+164        <activity android:name="com.example.capstone.ToolRequest" />
+164-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:157:9-49
+164-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:157:19-46
+165        <activity
+165-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:158:9-160:59
+166            android:name="com.example.capstone.MapsActivity"
+166-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:159:13-41
+167            android:label="@string/title_activity_maps" />
+167-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:160:13-56
+168        <activity android:name="com.example.capstone.MainActivity" >
+168-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:161:9-163:20
+168-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:161:19-47
+169        </activity>
+170        <activity
+170-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:164:9-175:20
+171            android:name="com.braintreepayments.api.BraintreeBrowserSwitchActivity"
+171-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:165:13-84
+172            android:launchMode="singleTask" >
+172-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:166:13-44
+173            <intent-filter>
+173-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:167:13-174:29
+174                <action android:name="android.intent.action.VIEW" />
+174-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:168:17-69
+174-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:168:25-66
+175
+176                <category android:name="android.intent.category.DEFAULT" />
+176-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:170:17-76
+176-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:170:27-73
+177                <category android:name="android.intent.category.BROWSABLE" />
+177-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:171:17-78
+177-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:171:27-75
+178
+179                <data android:scheme="com.example.capstone.braintree" />
+179-->/Volumes/RebandSome/DEVELOPER FILES/android/capstone/app/src/main/AndroidManifest.xml:173:23-66
+180            </intent-filter>
+181        </activity>
+182        <activity
+182-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:18:9-20:62
+183            android:name="com.braintreepayments.api.threedsecure.ThreeDSecureWebViewActivity"
+183-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:19:13-94
+184            android:theme="@style/bt_three_d_secure_theme" />
+184-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:20:13-59
+185        <activity
+185-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:21:9-23:64
+186            android:name="com.braintreepayments.api.dropin.DropInActivity"
+186-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:22:13-75
+187            android:theme="@style/bt_drop_in_activity_theme" />
+187-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:23:13-61
+188        <activity
+188-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:24:9-26:65
+189            android:name="com.braintreepayments.api.dropin.AddCardActivity"
+189-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:25:13-76
+190            android:theme="@style/bt_add_card_activity_theme" />
+190-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:26:13-62
+191        <activity
+191-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:27:9-29:70
+192            android:name="com.braintreepayments.api.dropin.VaultManagerActivity"
+192-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:28:13-81
+193            android:theme="@style/bt_vault_manager_activity_theme" />
+193-->[com.braintreepayments.api:drop-in:3.7.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/11ce527a57e4d6fca87387bec4058e33/jetified-drop-in-3.7.1/AndroidManifest.xml:29:13-67
+194        <activity
+194-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:23:9-27:75
+195            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+195-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:24:13-93
+196            android:excludeFromRecents="true"
+196-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:25:13-46
+197            android:exported="false"
+197-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:26:13-37
+198            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+198-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:27:13-72
+199        <!--
+200            Service handling Google Sign-In user revocation. For apps that do not integrate with
+201            Google Sign-In, this service will never be started.
+202        -->
+203        <service
+203-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:33:9-36:110
+204            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+204-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:34:13-89
+205            android:exported="true"
+205-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:35:13-36
+206            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" />
+206-->[com.google.android.gms:play-services-auth:17.0.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/c9cd2031bdf7c72fd9b710a7db776da3/jetified-play-services-auth-17.0.0/AndroidManifest.xml:36:13-107
+207        <service
+207-->[com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:29:9-35:19
+208            android:name="com.google.firebase.components.ComponentDiscoveryService"
+208-->[com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:30:13-84
+209            android:directBootAware="true"
+209-->[com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:34:13-43
+210            android:exported="false" >
+210-->[com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:31:13-37
+211            <meta-data
+211-->[com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:32:13-34:85
+212                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+212-->[com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:33:17-109
+213                android:value="com.google.firebase.components.ComponentRegistrar" />
+213-->[com.google.firebase:firebase-database:19.2.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/626bac48433db9e7f3aacab152bea692/jetified-firebase-database-19.2.1/AndroidManifest.xml:34:17-82
+214            <meta-data
+214-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:36:13-38:85
+215                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+215-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:37:17-109
+216                android:value="com.google.firebase.components.ComponentRegistrar" />
+216-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:38:17-82
+217            <meta-data
+217-->[com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:33:13-35:85
+218                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+218-->[com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:34:17-107
+219                android:value="com.google.firebase.components.ComponentRegistrar" />
+219-->[com.google.firebase:firebase-storage:19.1.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/38cf8377eb7ac9ac48ff8eada192b46d/jetified-firebase-storage-19.1.1/AndroidManifest.xml:35:17-82
+220        </service>
+221
+222        <activity
+222-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:24:9-31:50
+223            android:name="com.google.firebase.auth.internal.FederatedSignInActivity"
+223-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:25:13-85
+224            android:excludeFromRecents="true"
+224-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:26:13-46
+225            android:exported="true"
+225-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:27:13-36
+226            android:launchMode="singleTask"
+226-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:28:13-44
+227            android:permission="com.google.firebase.auth.api.gms.permission.LAUNCH_FEDERATED_SIGN_IN"
+227-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:29:13-102
+228            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+228-->[com.google.firebase:firebase-auth:19.2.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/7a9376d6ecdd338540be246e47407e5d/jetified-firebase-auth-19.2.0/AndroidManifest.xml:30:13-72
+229
+230        <meta-data
+230-->[com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:12:9-14:69
+231            android:name="com.google.android.gms.version"
+231-->[com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:13:13-58
+232            android:value="@integer/google_play_services_version" />
+232-->[com.google.maps.android:android-maps-utils:2.2.3] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/446f001bae1e8a2bea56ac5cfa921aae/jetified-android-maps-utils-2.2.3/AndroidManifest.xml:14:13-66
+233
+234        <activity
+234-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:15:9-17:62
+235            android:name="com.braintreepayments.api.AndroidPayActivity"
+235-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:16:13-72
+236            android:theme="@style/bt_transparent_activity" />
+236-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:17:13-59
+237        <activity
+237-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:18:9-20:62
+238            android:name="com.braintreepayments.api.GooglePaymentActivity"
+238-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:19:13-75
+239            android:theme="@style/bt_transparent_activity" />
+239-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:20:13-59
+240
+241        <service android:name="com.braintreepayments.api.internal.AnalyticsIntentService" />
+241-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:23:9-93
+241-->[com.braintreepayments.api:braintree:2.18.1] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/937e745928cf0354c6c6b6cde31cce85/jetified-braintree-2.18.1/AndroidManifest.xml:23:18-90
+242
+243        <provider
+243-->[com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:26:9-30:39
+244            android:name="com.google.firebase.provider.FirebaseInitProvider"
+244-->[com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:27:13-77
+245            android:authorities="com.example.capstone.firebaseinitprovider"
+245-->[com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:28:13-72
+246            android:exported="false"
+246-->[com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:29:13-37
+247            android:initOrder="100" />
+247-->[com.google.firebase:firebase-common:19.3.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/1d98478fcfc711d7b868742d30b12593/jetified-firebase-common-19.3.0/AndroidManifest.xml:30:13-36
+248
+249        <activity
+249-->[com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:23:9-26:75
+250            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+250-->[com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:24:13-79
+251            android:exported="false"
+251-->[com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:25:13-37
+252            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+252-->[com.google.android.gms:play-services-base:17.1.0] /Users/rebanclifffajardo/.gradle/caches/transforms-2/files-2.1/050caa3f0d7bdb092be2c6731bb1be21/jetified-play-services-base-17.1.0/AndroidManifest.xml:26:13-72
+253    </application>
+254
+255</manifest>

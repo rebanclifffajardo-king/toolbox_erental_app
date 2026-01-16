@@ -1,0 +1,130 @@
+{
+  "project_info": {
+    "project_number": "1056183088928",
+    "firebase_url": "https://toolboxrentalapp.firebaseio.com",
+    "project_id": "toolboxrentalapp",
+    "storage_bucket": "toolboxrentalapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056183088928:android:73dd37db9b8563baa14945",
+        "android_client_info": {
+          "package_name": "com.example.capstone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1056183088928-9vtq62r6eoui7kjoii3mro1e706tspeu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.capstone",
+            "certificate_hash": "8a17d74770d41acbb4c28261ae2e311442c908c6"
+          }
+        },
+        {
+          "client_id": "1056183088928-fpmratqh94o5bcunsiucdhmls7ehoku8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.capstone",
+            "certificate_hash": "485ef9373c3ff5676b235496a08ae326fd185756"
+          }
+        },
+        {
+          "client_id": "1056183088928-qkc88ku2el8kjg65uadqca42dea6s3kl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_oBbS3D6DNr-ax1EDBdTfssgCJGzwRRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1056183088928-qkc88ku2el8kjg65uadqca42dea6s3kl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056183088928:android:d32178d2ec11897fa14945",
+        "android_client_info": {
+          "package_name": "com.example.toolboxapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1056183088928-4p7n9jlcd71nni4cktij20mos9ru7h3g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.toolboxapp",
+            "certificate_hash": "08036f8f5da26d99e7d36e59c979e5c0cea4b536"
+          }
+        },
+        {
+          "client_id": "1056183088928-qkc88ku2el8kjg65uadqca42dea6s3kl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_oBbS3D6DNr-ax1EDBdTfssgCJGzwRRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1056183088928-qkc88ku2el8kjg65uadqca42dea6s3kl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056183088928:android:f664465935f15229",
+        "android_client_info": {
+          "package_name": "com.example.toolboxerentalapp.toolboxerentalapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1056183088928-dmip9t44k9j50ibdp8od1qqns9b020d1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.toolboxerentalapp.toolboxerentalapp",
+            "certificate_hash": "08036f8f5da26d99e7d36e59c979e5c0cea4b536"
+          }
+        },
+        {
+          "client_id": "1056183088928-qkc88ku2el8kjg65uadqca42dea6s3kl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_oBbS3D6DNr-ax1EDBdTfssgCJGzwRRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1056183088928-qkc88ku2el8kjg65uadqca42dea6s3kl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

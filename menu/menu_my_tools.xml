@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_mytrans"
+        android:icon="@drawable/ic_mytrans"
+        android:title="Main" />
+
+    <item
+        android:id="@+id/navigation_rented_item"
+        android:icon="@drawable/ic_renteditem"
+        android:title="Rented Items" />
+
+    <item
+        android:id="@+id/navigation_bar"
+        android:icon="@drawable/ic_bargraph"
+        android:title="Sales Graph" />
+
+    <item
+        android:id="@+id/navigation_chart"
+        android:icon="@drawable/ic_piechart"
+        android:title="Item Chart"
+        />
+
+</menu>
